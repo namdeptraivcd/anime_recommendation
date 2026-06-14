@@ -1,0 +1,69 @@
+recommender: "MF_svm"
+
+rating_threshold: 8
+n_negatives: 100
+
+MF_logistic:
+  n_factors: 256
+  learning_rate: 0.01
+  n_epochs: 16
+  reg_lambda: 1e-4
+  patience: 3
+  verbose: True
+
+MF_bpr:
+  n_factors: 256
+  learning_rate: 0.0005
+  n_epochs: 10
+  reg_lambda: 1e-4
+  batch_size: 2048
+  n_negatives: 15
+  patience: 3
+  verbose: True
+
+SVM:
+  n_factors: 256
+  learning_rate: 0.005
+  n_epochs: 30
+  reg_lambda: 1e-4
+  patience: 3
+  verbose: True
+
+GMF:
+  n_factors: 64
+  learning_rate: 0.001
+  n_epochs: 20
+  reg_lambda: 1e-4
+  batch_size: 2048
+  patience: 3
+  verbose: True
+
+MLP:
+  n_factors: 256
+  learning_rate: 0.00003
+  n_epochs: 50
+  reg_lambda: 1e-3
+  batch_size: 2048
+  patience: 3
+  verbose: True
+
+NeuMF:
+  n_factors: 32
+  layers: [64, 32, 16]
+  dropout: 0.2
+  learning_rate: 0.001
+  n_epochs: 20
+  reg_lambda: 1e-4
+  batch_size: 2048
+  patience: 3
+  verbose: True
+
+NFM:
+  layers: [128, 64]
+  dropout: 0.3
+  learning_rate: 0.001
+  n_epochs: 20
+  reg_lambda: 1e-4
+  batch_size: 2048
+  patience: 3
+  verbose: True
